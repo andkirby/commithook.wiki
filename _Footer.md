@@ -1,1 +1,1 @@
-Found an issue? [Let's post it!](https://github.com/andkirby/commithook/issues/new).
+Found an issue? [Let's post it!](/issues/new).
