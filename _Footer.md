@@ -1,1 +1,1 @@
-Found an issue? [Let's post it!](../issues/new).
+Found an issue? [Let's post it!](commithook/issues/new).
