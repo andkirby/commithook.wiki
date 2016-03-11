@@ -41,16 +41,16 @@ And install...
 $ cd myproject
 $ commithook install
 ```
-[More info about installation.](doc/composer-installation.md)
+[More info about installation.](composer-installation.md)
 
-## [Configuring](doc/configuring.md)
+## [Configuring](configuring.md)
 
-## [Set up GIT hooks manually](doc/manual-setup.md)
+## [Set up GIT hooks manually](manual-setup.md)
 
 ## Features
-### [Commit Message Validation](doc/commit-msg.md)
+### [Commit Message Validation](commit-msg.md)
 
-### [Ignoring Code Validators](doc/ignore-validator.md)
+### [Ignoring Code Validators](ignore-validator.md)
 
 ## Release notes
 You may find them in [Readme file](../blob/master/README.md).
